@@ -254,8 +254,8 @@ public class Character : MonoBehaviour
        {
            attackDamage = damage - 3;
        }
-        PlayDebuff();
-        enemyManager.enemies[enemyIndex].TryGetComponent<Enemy>(out Enemy enemyScript);
+       PlaySlash();
+       enemyManager.enemies[enemyIndex].TryGetComponent<Enemy>(out Enemy enemyScript);
        enemyScript.takeDamage((int)(attackDamage * 0.8));
        debuffed = false;
        buffed = false;
