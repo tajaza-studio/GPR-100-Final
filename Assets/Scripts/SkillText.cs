@@ -26,13 +26,13 @@ public class SkillText : MonoBehaviour
             case BattleSystem.State.MC_TURN:
                 switch (uiController.skillHovered) {
                     case 0:
-                        text.text = "MC buffs one ally's next healing or damaging skill.";
+                        text.text = "Rune buffs one ally's next healing or damaging skill.";
                         break;
                     case 1:
-                        text.text = "MC debuffs one enemy's next attack.";
+                        text.text = "Rune debuffs one enemy's next attack.";
                         break;
                     case 2:
-                        text.text = "MC slashes one enemy with their sword for medium damage";
+                        text.text = "Rune slashes one enemy with their sword for medium damage";
                         break;
                 }
                 break;
