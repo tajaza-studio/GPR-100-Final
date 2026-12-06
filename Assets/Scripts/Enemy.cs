@@ -11,6 +11,18 @@ public class Enemy : MonoBehaviour {
     [SerializeField] GameObject Fighter;
 
     [SerializeField] GameObject debuffMarker;
+    [SerializeField] private AudioClip slashSound;
+    private void Awake()
+    {
+        // Automatically grabs the single AudioSource on this active GameObject
+        audioSource = GetComponent<AudioSource>();
+    }
+
+    private AudioSource audioSource;
+
+    public void PlaySlash() => audioSource.PlayOneShot(slashSound);
+
+
 
     Character mcScript;
     Character priestScript;
@@ -57,6 +69,7 @@ public class Enemy : MonoBehaviour {
 
         if (aoe) 
         {
+            PlaySlash();
             if (mcScript.isAlive)
             {
                 mcScript.takeDamage(attackDamage);
@@ -77,6 +90,7 @@ public class Enemy : MonoBehaviour {
         }
         while (attacking)
         {
+            PlaySlash();
             switch (attackRandom % 3)
             {
                 case (0):

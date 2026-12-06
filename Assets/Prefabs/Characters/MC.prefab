@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 2838518614517069058}
   - component: {fileID: 1088970617763279257}
   - component: {fileID: 466661534713553648}
+  - component: {fileID: 7250245918921165408}
   m_Layer: 0
   m_Name: MC
   m_TagString: Untagged
@@ -108,7 +109,6 @@ MonoBehaviour:
   enemyManager: {fileID: 0}
   characterManager: {fileID: 0}
   healthBar: {fileID: 0}
-  deathMarker: {fileID: 0}
   buffMarker: {fileID: 710937457327549307}
   damage: 4
   aoe: 0
@@ -117,7 +117,13 @@ MonoBehaviour:
   isAlive: 1
   buffed: 0
   debuffed: 0
-  priestBonkSound: {fileID: 0}
+  healSound: {fileID: 8300000, guid: 1b4f11929e9375d449baf5f37f47d3c0, type: 3}
+  bonkSound: {fileID: 8300000, guid: 1e27c0e42c697e142828cb88ed9d71b1, type: 3}
+  slashSound: {fileID: 8300000, guid: 7671d69586fdabf49b14eca1836c00d8, type: 3}
+  debuffSound: {fileID: 8300000, guid: 6ba733065d2507f47b6ba29db4f65b55, type: 3}
+  buffSound: {fileID: 8300000, guid: f9967cd63d030df428bbffbb829c2033, type: 3}
+  chopSound: {fileID: 8300000, guid: 3b0cf3138953a814295fb09733877b28, type: 3}
+  drainSound: {fileID: 8300000, guid: 3d1ba55f1792a884d8f3325a07c5fe6e, type: 3}
   spriteManager: {fileID: 0}
 --- !u!114 &466661534713553648
 MonoBehaviour:
@@ -135,6 +141,103 @@ MonoBehaviour:
   Alive: {fileID: 21300000, guid: 7514b4c0d8d644a4b90af7438b02e179, type: 3}
   Hurt: {fileID: 21300000, guid: 0bfa4990dfabbb74daf0351ea2385945, type: 3}
   Dead: {fileID: 21300000, guid: 976425c412fd9a240bf53ab32e536638, type: 3}
+--- !u!82 &7250245918921165408
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3542449355986364108}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1001 &4976380613104998611
 PrefabInstance:
   m_ObjectHideFlags: 0
