@@ -20,9 +20,34 @@ public class Character : MonoBehaviour
     public bool buffed = false;
     public bool debuffed = false;
 
-    [SerializeField] AudioClip priestBonkSound;
+    [Header("Sound Clips")]
+    [SerializeField] private AudioClip healSound;
+    [SerializeField] private AudioClip bonkSound;
+    [SerializeField] private AudioClip slashSound;
+    [SerializeField] private AudioClip debuffSound;
+    [SerializeField] private AudioClip buffSound;
+    [SerializeField] private AudioClip chopSound;
+    [SerializeField] private AudioClip drainSound;
+    [SerializeField] private AudioClip cleaveSound;
+
+
+    private void Awake()
+    {
+        // Automatically grabs the single AudioSource on this active GameObject
+        audioSource = GetComponent<AudioSource>();
+    }
 
     private AudioSource audioSource;
+
+    public void PlayHeal() => audioSource.PlayOneShot(healSound);
+    public void PlayBonk() => audioSource.PlayOneShot(bonkSound);
+    public void PlaySlash() => audioSource.PlayOneShot(slashSound);
+    public void PlayDebuff() => audioSource.PlayOneShot(debuffSound);
+    public void PlayBuff() => audioSource.PlayOneShot(buffSound);
+    public void PlayChop() => audioSource.PlayOneShot(chopSound);
+    public void PlayDrain() => audioSource.PlayOneShot(drainSound);
+    public void PlayCleave() => audioSource.PlayOneShot(cleaveSound);
+
 
     [SerializeField] SpriteManager spriteManager;
 
@@ -70,16 +95,6 @@ public class Character : MonoBehaviour
         return heal;
     }
 
-   /* public void buffDamage()
-    {
-        damage += 3;
-    }
-    
-    public void debuffDamage()
-    {
-        damage -= 3;
-    } */
-
     public void SetupHealthBar() {
         Vector3 offset = new Vector3(3f, 0f, 0f);
         GameObject healthBarObject = Instantiate(healthBar, transform.position + offset, Quaternion.identity);
@@ -88,9 +103,7 @@ public class Character : MonoBehaviour
         healthBarScript.UpdateHealth(currentHealth);
     }
     
-    //
     // SKILLS
-    //
 
     //Priest Skills
      public void priestHeal(int characterIndex)
@@ -105,6 +118,8 @@ public class Character : MonoBehaviour
             attackDamage = damage - 3;
         }
         int healAmount = (int)(attackDamage * 1.3);
+
+        PlayHeal();
         if (characterIndex == 0)
         {
             characterManager.characters[characterIndex].TryGetComponent<Character>(out Character priestScript);
@@ -142,6 +157,8 @@ public class Character : MonoBehaviour
         } 
 
         int healAmount = (int)(attackDamage * 0.6);
+        PlayHeal();
+
         for (int i = 0; i < characterManager.characters.Count; i++)
         {
             if (i == 0)
@@ -183,21 +200,20 @@ public class Character : MonoBehaviour
         {
             attackDamage = damage - 3;
         }
+        PlayBonk();
         enemyManager.enemies[enemyIndex].TryGetComponent<Enemy>(out Enemy enemyScript);
         enemyScript.takeDamage((int)(attackDamage * 0.6));
         debuffed = false;
         buffed = false;
 
-        // play sound
-        audioSource.clip = priestBonkSound;
-        audioSource.Play();
     }
 
 
      //MC Skills
      public void mcEnhance(int characterIndex)
      {
-        
+        PlayBuff();
+
         if (characterIndex == 0)
         {
             characterManager.characters[characterIndex].TryGetComponent<Character>(out Character priestScript);
@@ -220,6 +236,7 @@ public class Character : MonoBehaviour
 
      public void mcSunder(int enemyIndex)
      {
+        PlayDebuff();
         enemyManager.enemies[enemyIndex].TryGetComponent<Enemy>(out Enemy enemyScript);
         enemyScript.debuffed = true;
         debuffed = false;
@@ -237,6 +254,7 @@ public class Character : MonoBehaviour
        {
            attackDamage = damage - 3;
        }
+       PlaySlash();
        enemyManager.enemies[enemyIndex].TryGetComponent<Enemy>(out Enemy enemyScript);
        enemyScript.takeDamage((int)(attackDamage * 0.8));
        debuffed = false;
@@ -254,6 +272,7 @@ public class Character : MonoBehaviour
         if (debuffed) {
             attackDamage = damage - 3;
         }
+        PlayChop();
         enemyManager.enemies[enemyIndex].TryGetComponent<Enemy>(out Enemy enemyScript);
         enemyScript.takeDamage(attackDamage);
         debuffed = false;
@@ -269,6 +288,8 @@ public class Character : MonoBehaviour
         if (debuffed) {
             attackDamage = damage - 3;
         }
+        PlayCleave();
+
         for (int i = enemyManager.enemies.Count - 1; i >= 0; i--)
         {
             enemyManager.enemies[i].TryGetComponent<Enemy>(out Enemy enemyScript);
@@ -288,6 +309,7 @@ public class Character : MonoBehaviour
         if (debuffed) {
             attackDamage = damage - 3;
         }
+        PlayDrain();
         enemyManager.enemies[enemyIndex].TryGetComponent<Enemy>(out Enemy enemyScript);
         enemyScript.takeDamage((int)(attackDamage * 0.7));
         healHealth((int)(attackDamage * 0.7));

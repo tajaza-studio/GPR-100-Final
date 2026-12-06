@@ -160,18 +160,6 @@ public class BattleSystem : MonoBehaviour
                 break;
         }
         // checks for buffs / debuffs to remove
-        /*characterManager.characters[0].TryGetComponent<Character>(out Character priestScript);
-        if (priestScript.buffed)
-        {
-            priestScript.buffed = false;
-            priestScript.debuffDamage();
-        }
-
-        if (priestScript.debuffed)
-        {
-            priestScript.debuffed = false;
-            priestScript.buffDamage();
-        } */
 
         // waits
         uiController.ResetGamePointers();
@@ -196,19 +184,6 @@ public class BattleSystem : MonoBehaviour
                 mc.mcSlash(uiController.enemyHovered);
                 break;
         }
-        // checks for buffs / debuffs to remove
-       /* characterManager.characters[1].TryGetComponent<Character>(out Character mcScript);
-        if (mcScript.buffed)
-        {
-            mcScript.buffed = false;
-            mcScript.debuffDamage();
-        }
-
-        if (mcScript.debuffed)
-        {
-            mcScript.debuffed = false;
-            mcScript.buffDamage();
-        } */
 
         // waits
         uiController.ResetGamePointers();

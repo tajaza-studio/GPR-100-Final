@@ -109,7 +109,6 @@ MonoBehaviour:
   enemyManager: {fileID: 0}
   characterManager: {fileID: 0}
   healthBar: {fileID: 0}
-  deathMarker: {fileID: 0}
   buffMarker: {fileID: 3025178995711557505}
   damage: 3
   aoe: 0
@@ -118,7 +117,13 @@ MonoBehaviour:
   isAlive: 1
   buffed: 0
   debuffed: 0
-  priestBonkSound: {fileID: 0}
+  healSound: {fileID: 8300000, guid: 1b4f11929e9375d449baf5f37f47d3c0, type: 3}
+  bonkSound: {fileID: 8300000, guid: 1e27c0e42c697e142828cb88ed9d71b1, type: 3}
+  slashSound: {fileID: 8300000, guid: 7671d69586fdabf49b14eca1836c00d8, type: 3}
+  debuffSound: {fileID: 8300000, guid: 6ba733065d2507f47b6ba29db4f65b55, type: 3}
+  buffSound: {fileID: 8300000, guid: f9967cd63d030df428bbffbb829c2033, type: 3}
+  chopSound: {fileID: 8300000, guid: 3b0cf3138953a814295fb09733877b28, type: 3}
+  drainSound: {fileID: 8300000, guid: 3d1ba55f1792a884d8f3325a07c5fe6e, type: 3}
   spriteManager: {fileID: 0}
 --- !u!114 &-3693050604724092068
 MonoBehaviour:
@@ -148,7 +153,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0

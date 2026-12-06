@@ -243,7 +243,7 @@ GameObject:
   - component: {fileID: 144554391}
   - component: {fileID: 144554390}
   m_Layer: 0
-  m_Name: Audio Source
+  m_Name: Battle Music Audio Source
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1573,6 +1573,34 @@ PrefabInstance:
       value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 1088970617763279257, guid: 076cbaf8b2ee23649bc8421a82413dae, type: 3}
+      propertyPath: playBonkSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1088970617763279257, guid: 076cbaf8b2ee23649bc8421a82413dae, type: 3}
+      propertyPath: playBuffSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1088970617763279257, guid: 076cbaf8b2ee23649bc8421a82413dae, type: 3}
+      propertyPath: playChopSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1088970617763279257, guid: 076cbaf8b2ee23649bc8421a82413dae, type: 3}
+      propertyPath: playHealSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1088970617763279257, guid: 076cbaf8b2ee23649bc8421a82413dae, type: 3}
+      propertyPath: playDrainSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1088970617763279257, guid: 076cbaf8b2ee23649bc8421a82413dae, type: 3}
+      propertyPath: playSlashSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1088970617763279257, guid: 076cbaf8b2ee23649bc8421a82413dae, type: 3}
+      propertyPath: playDebuffSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1088970617763279257, guid: 076cbaf8b2ee23649bc8421a82413dae, type: 3}
       propertyPath: characterManager
       value: 
       objectReference: {fileID: 903374632322140040}
@@ -1714,13 +1742,41 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1978578583}
     - target: {fileID: 3621567190825739001, guid: 469872945c8333140b0d8a23cb3a09f3, type: 3}
+      propertyPath: playBonkSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3621567190825739001, guid: 469872945c8333140b0d8a23cb3a09f3, type: 3}
+      propertyPath: playBuffSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3621567190825739001, guid: 469872945c8333140b0d8a23cb3a09f3, type: 3}
+      propertyPath: playChopSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3621567190825739001, guid: 469872945c8333140b0d8a23cb3a09f3, type: 3}
+      propertyPath: playHealSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3621567190825739001, guid: 469872945c8333140b0d8a23cb3a09f3, type: 3}
       propertyPath: turnIndicator
       value: 
       objectReference: {fileID: 1463629027}
     - target: {fileID: 3621567190825739001, guid: 469872945c8333140b0d8a23cb3a09f3, type: 3}
+      propertyPath: playDrainSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3621567190825739001, guid: 469872945c8333140b0d8a23cb3a09f3, type: 3}
+      propertyPath: playSlashSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3621567190825739001, guid: 469872945c8333140b0d8a23cb3a09f3, type: 3}
       propertyPath: turnCountLabel
       value: 
       objectReference: {fileID: 1801654494}
+    - target: {fileID: 3621567190825739001, guid: 469872945c8333140b0d8a23cb3a09f3, type: 3}
+      propertyPath: playDebuffSound
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 3621567190825739001, guid: 469872945c8333140b0d8a23cb3a09f3, type: 3}
       propertyPath: turnIndicatorVisual
       value: 
@@ -1814,6 +1870,34 @@ PrefabInstance:
     - target: {fileID: 702757628999208062, guid: ca437c78ff1eb4749bf1d05e4d008d6e, type: 3}
       propertyPath: currentHealth
       value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 702757628999208062, guid: ca437c78ff1eb4749bf1d05e4d008d6e, type: 3}
+      propertyPath: playBonkSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 702757628999208062, guid: ca437c78ff1eb4749bf1d05e4d008d6e, type: 3}
+      propertyPath: playBuffSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 702757628999208062, guid: ca437c78ff1eb4749bf1d05e4d008d6e, type: 3}
+      propertyPath: playChopSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 702757628999208062, guid: ca437c78ff1eb4749bf1d05e4d008d6e, type: 3}
+      propertyPath: playHealSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 702757628999208062, guid: ca437c78ff1eb4749bf1d05e4d008d6e, type: 3}
+      propertyPath: playDrainSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 702757628999208062, guid: ca437c78ff1eb4749bf1d05e4d008d6e, type: 3}
+      propertyPath: playSlashSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 702757628999208062, guid: ca437c78ff1eb4749bf1d05e4d008d6e, type: 3}
+      propertyPath: playDebuffSound
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 702757628999208062, guid: ca437c78ff1eb4749bf1d05e4d008d6e, type: 3}
       propertyPath: characterManager
@@ -1943,6 +2027,34 @@ PrefabInstance:
     - target: {fileID: 8053262646762839686, guid: 71c8444c51feb1049a24af2936be78ef, type: 3}
       propertyPath: currentHealth
       value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 8053262646762839686, guid: 71c8444c51feb1049a24af2936be78ef, type: 3}
+      propertyPath: playBonkSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8053262646762839686, guid: 71c8444c51feb1049a24af2936be78ef, type: 3}
+      propertyPath: playBuffSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8053262646762839686, guid: 71c8444c51feb1049a24af2936be78ef, type: 3}
+      propertyPath: playChopSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8053262646762839686, guid: 71c8444c51feb1049a24af2936be78ef, type: 3}
+      propertyPath: playHealSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8053262646762839686, guid: 71c8444c51feb1049a24af2936be78ef, type: 3}
+      propertyPath: playDrainSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8053262646762839686, guid: 71c8444c51feb1049a24af2936be78ef, type: 3}
+      propertyPath: playSlashSound
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8053262646762839686, guid: 71c8444c51feb1049a24af2936be78ef, type: 3}
+      propertyPath: playDebuffSound
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 8053262646762839686, guid: 71c8444c51feb1049a24af2936be78ef, type: 3}
       propertyPath: characterManager
