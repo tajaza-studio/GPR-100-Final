@@ -32,22 +32,22 @@ public class MainMenuController : MonoBehaviour
                     StartCoroutine(OnPlaySelect("Tutorial"));  
                 }
                 break;
+//            case 1:
+//                transform.position = settingsButton.position;
+//                if (Input.GetButtonDown("Select") && !isTransitioning) {
+//                    isTransitioning = true;
+//                    Debug.Log("no settings yet");
+//                    StartCoroutine(OnPlaySelect("Settings"));
+//                }
+//                break;
             case 1:
-                transform.position = settingsButton.position;
-                if (Input.GetButtonDown("Select") && !isTransitioning) {
-                    isTransitioning = true;
-                    Debug.Log("no settings yet");
-                    StartCoroutine(OnPlaySelect("Settings"));
-                }
-                break;
-            case 2:
                 transform.position = creditsButton.position;
                 if (Input.GetButtonDown("Select") && !isTransitioning) {
                     isTransitioning = true;
                     StartCoroutine(OnPlaySelect("Credits"));
                 }
                 break;
-            case 3:
+            case 2:
                 transform.position = quitButton.position;
                 if (Input.GetButtonDown("Select") && !isTransitioning) {
                     isTransitioning = true;
@@ -58,10 +58,10 @@ public class MainMenuController : MonoBehaviour
         }
 
         if (Input.GetButtonDown("Up") && ! isTransitioning) {
-            optionHovered = (optionHovered + 3) % 4;
+            optionHovered = (optionHovered + 2) % 3;
         }
         if (Input.GetButtonDown("Down") && ! isTransitioning) {
-            optionHovered = (optionHovered + 1) % 4;
+            optionHovered = (optionHovered + 1) % 3;
         }
     }
 }
